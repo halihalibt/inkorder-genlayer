@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>InkOrder · GenLayer</title
+  ><link rel="stylesheet" href="style.css" />
+  <body>
+    <main>
+      <header>
+        <b>▤ &nbsp; InkOrder</b><small>CSS &nbsp; / &nbsp; CASCADE LAB</small>
+      </header>
+      <h1>Which rule wins<span>?</span></h1>
+      <p>
+        Audit the color of <code>button#pay.cta</code> across eight state
+        combinations.
+      </p>
+      <section>
+        <div>
+          <h2>01 &nbsp; Rule stack</h2>
+          <div id="rules"></div>
+          <button id="add">＋ Add rule</button>
+          <p>
+            Start with button, .cta or #pay. Append .cta, :hover, :focus or
+            :disabled. Later ties win. One author layer only.
+          </p>
+        </div>
+        <div>
+          <h2>02 &nbsp; State proofs</h2>
+          <div id="samples"></div>
+          <h3 id="summary"></h3>
+        </div>
+      </section>
+      <div class="bar">
+        <button id="wallet" data-title="Link signing wallet"></button
+        ><button id="send">Publish audit ↗</button>
+      </div>
+      <footer>
+        <div>
+          Studionet · 61999 &nbsp; / &nbsp; Public input · Protocol deposit up
+          to 0.03 test GEN &nbsp; <a id="contract">Contract ↗</a>
+        </div>
+        <p role="status" id="notice"></p>
+        <a id="tx"></a>
+        <select id="case" aria-label="Example">
+          <option>one</option>
+          <option>two</option>
+          <option>three</option></select
+        ><button id="sample">Read chain example</button>
+        <details id="result">
+          <summary>Finalized record</summary>
+          <pre id="record"></pre>
+        </details>
+      </footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

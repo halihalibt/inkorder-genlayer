@@ -1,0 +1,58 @@
+{
+  "one": [
+    [
+      "button",
+      "#162435",
+      false
+    ],
+    [
+      ".cta:hover",
+      "#d34420",
+      false
+    ],
+    [
+      "#pay",
+      "#205ddd",
+      false
+    ]
+  ],
+  "two": [
+    [
+      "button",
+      "#162435",
+      false
+    ],
+    [
+      ".cta:hover",
+      "#d34420",
+      false
+    ],
+    [
+      ".cta:focus",
+      "#009776",
+      true
+    ]
+  ],
+  "three": [
+    [
+      "button",
+      "#162435",
+      false
+    ],
+    [
+      "#pay",
+      "#205ddd",
+      false
+    ],
+    [
+      "button:disabled",
+      "#b55200",
+      true
+    ],
+    [
+      ".cta:hover",
+      "#d34420",
+      false
+    ]
+  ]
+}
