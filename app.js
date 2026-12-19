@@ -1,6 +1,6 @@
 import { createClient } from "genlayer-js";
 import { studionet } from "genlayer-js/chains";
-const address = "0x0f7396341FE62934BA8A9DD4686b3fdccC20E6Ea",
+const address = "0xA9F93a1C8913b4DAF59A5045626B6531Dcb75b11",
   rpc = "https://studio.genlayer.com/api",
   explorer = "https://explorer-studio.genlayer.com/",
   key = "track" + address,
@@ -211,7 +211,7 @@ el("send").onclick = async () => {
 let rules = [
     ["button", "#323c44", false],
     [".cta:hover", "#ee5c33", false],
-    ["#pay", "#3638bc", false],
+    [".cta:focus.cta", "#3638bc", true],
   ],
   valid = true;
 function payload() {
@@ -263,6 +263,7 @@ function paint() {
     rules.forEach(([s, c, f], j) => {
       if (
         !s
+          .replaceAll(".cta", "")
           .split(":")
           .slice(1)
           .every((x) => flags.includes(x))
@@ -297,7 +298,7 @@ function paint() {
     : "Every rule wins at least once";
 }
 el("add").onclick = () => {
-  rules.push([".cta:focus", "#168156", true]);
+  rules.push(["#pay:disabled", "#168156", true]);
   editor();
 };
 editor();

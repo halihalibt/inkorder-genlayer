@@ -42,6 +42,12 @@ class TestProof(unittest.TestCase):
             self.assertEqual(stored["proof"], v["proof"])
             self.assertEqual(self.c.lookup("0xdef", v["label"]), "")
 
+    def test_class_after_pseudo_class(self):
+        rules = self.cases["four"]
+        expected = [0, 1, 2, 2, 0, 1, 2, 2]
+        for compute in (code.solve, code.audit):
+            self.assertEqual(compute(rules)["winners"], expected)
+
     def test_replay(self):
         raw = json.dumps(self.cases["one"])
         self.c.submit("a", raw)

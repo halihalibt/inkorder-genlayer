@@ -54,5 +54,22 @@
       "#d34420",
       false
     ]
+  ],
+  "four": [
+    [
+      "button.cta",
+      "#ffeeaa",
+      false
+    ],
+    [
+      ".cta:hover.cta",
+      "#c31122",
+      false
+    ],
+    [
+      "#pay:focus.cta",
+      "#440000",
+      true
+    ]
   ]
 }

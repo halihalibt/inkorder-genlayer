@@ -32,12 +32,12 @@ def table(rules, alternate):
         scores = []
         for i, (s, color, important) in enumerate(rules):
             if alternate:
-                parts = s.split(":")
+                parts = s.replace(".cta", "").split(":")
                 flags = {"hover":1, "focus":2, "disabled":4}
                 if any(not state & flags[p] for p in parts[1:]):
                     continue
                 score = int(important)*10000 + int(parts[0].startswith("#"))*1000
-                score += (len(parts)-1 + len(parts[0].split("."))-1)*10 + int(parts[0].startswith("button"))
+                score += (len(parts)-1 + s.count(".cta"))*10 + int(parts[0].startswith("button"))
             else:
                 if any(p in s and not state & (1 << j) for j,p in enumerate((":hover",":focus",":disabled"))):
                     continue
