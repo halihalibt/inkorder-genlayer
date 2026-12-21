@@ -1,0 +1,4 @@
+Quiet checkout, edition 1
+Moving a pointer over a resting payment button must preserve its ink color.
+A keyboard-focused button must also retain its ink color on hover.
+An unavailable button must keep its disabled ink when hovered, focused, or both.
