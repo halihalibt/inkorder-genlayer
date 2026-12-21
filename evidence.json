@@ -1,302 +1,550 @@
 [
   {
     "label": "deploy",
-    "hash": "0xc5013ef0c4fda744d9a040d6f77c8a51e6d906d4a9d4919c72082a2d95c81f08",
-    "link": "https://explorer-studio.genlayer.com/transactions/0xc5013ef0c4fda744d9a040d6f77c8a51e6d906d4a9d4919c72082a2d95c81f08",
+    "hash": "0x0557632b86ce0c880886161257d4c8c640d0db270014eff9766a787f5080ba8d",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x0557632b86ce0c880886161257d4c8c640d0db270014eff9766a787f5080ba8d",
     "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0xA9F93a1C8913b4DAF59A5045626B6531Dcb75b11",
+    "contract": "0x95657947b060cBb0A2F57a7fcB395881B5896468",
     "status": "FINALIZED",
     "result": "MAJORITY_AGREE",
     "execution": "SUCCESS",
     "leader_only": false,
     "votes": {
-      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
       "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
-      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
       "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
     },
     "deposit_wei": "25000000000008470",
-    "sha256": "7b19dd4253f637278c16d00577a2b1f853908d8d164906915a100959900dfbd2"
+    "sha256": "0df41c723ab7c461b9b045f9faee0f87e7c1499b74af0456710572091fd37c3e"
   },
   {
     "label": "one",
-    "hash": "0xfc7247b5ef3dc2c9e06a86fec7e18092aec9e7efca1b0f378ae49a04b81a0863",
-    "link": "https://explorer-studio.genlayer.com/transactions/0xfc7247b5ef3dc2c9e06a86fec7e18092aec9e7efca1b0f378ae49a04b81a0863",
+    "hash": "0x1c608e475d4d2a7f7833fba83afdc892b37e33a48b1f213d486fb7ecba1e5387",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x1c608e475d4d2a7f7833fba83afdc892b37e33a48b1f213d486fb7ecba1e5387",
     "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0xA9F93a1C8913b4DAF59A5045626B6531Dcb75b11",
+    "contract": "0x95657947b060cBb0A2F57a7fcB395881B5896468",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        "halihalibt/inkorder-genlayer/b1bda4b2889749e363aff9ffbe750b19ba6fcbf9/button-policy.txt",
+        "59d01ef6dc01d694c26a4adf07534a6ee194ec66f983b3085bb17ca9841d5b5c",
+        [
+          [
+            "button",
+            "#162435",
+            false
+          ],
+          [
+            ".cta:hover",
+            "#d34420",
+            false
+          ],
+          [
+            ".cta:focus",
+            "#009776",
+            true
+          ],
+          [
+            "#pay:disabled",
+            "#dddddd",
+            true
+          ]
+        ]
+      ],
+      "label": "one",
+      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
+      "proof": {
+        "active": "one",
+        "cascade": {
+          "unused": [],
+          "winners": [
+            0,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "colors": [
+          "#162435",
+          "#d34420",
+          "#009776",
+          "#009776",
+          "#dddddd",
+          "#dddddd",
+          "#dddddd",
+          "#dddddd"
+        ],
+        "defects": [],
+        "policy": "59d01ef6dc01d694c26a4adf07534a6ee194ec66f983b3085bb17ca9841d5b5c",
+        "relations": [
+          "DIFFERENT",
+          "SAME",
+          "SAME",
+          "SAME",
+          "SAME"
+        ],
+        "status": "RELEASED"
+      }
+    }
+  },
+  {
+    "label": "two",
+    "hash": "0xf93d1a69eaed289acd3992f86525ff75057954e71e41fb007769b9e4ffc2bdf2",
+    "link": "https://explorer-studio.genlayer.com/transactions/0xf93d1a69eaed289acd3992f86525ff75057954e71e41fb007769b9e4ffc2bdf2",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x95657947b060cBb0A2F57a7fcB395881B5896468",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        "halihalibt/inkorder-genlayer/692fcf7e2da48466f0cf8a895bacc35f7f305fb2/quiet-button.txt",
+        "4b67bdde1f56fe86c4d3f969cc68b972d71b37bad77124525f8f4aeaffd0b229",
+        [
+          [
+            "button",
+            "#162435",
+            false
+          ],
+          [
+            ".cta:hover",
+            "#d34420",
+            false
+          ],
+          [
+            ".cta:focus",
+            "#009776",
+            true
+          ],
+          [
+            "#pay:disabled",
+            "#dddddd",
+            true
+          ]
+        ]
+      ],
+      "label": "two",
+      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
+      "proof": {
+        "active": "",
+        "cascade": {
+          "unused": [],
+          "winners": [
+            0,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "colors": [
+          "#162435",
+          "#d34420",
+          "#009776",
+          "#009776",
+          "#dddddd",
+          "#dddddd",
+          "#dddddd",
+          "#dddddd"
+        ],
+        "defects": [
+          [
+            0,
+            1,
+            "SAME"
+          ]
+        ],
+        "policy": "4b67bdde1f56fe86c4d3f969cc68b972d71b37bad77124525f8f4aeaffd0b229",
+        "relations": [
+          "SAME",
+          "SAME",
+          "SAME",
+          "SAME",
+          "SAME"
+        ],
+        "status": "BLOCKED"
+      }
+    }
+  },
+  {
+    "label": "three",
+    "hash": "0xd4f50c5863a45d2642761272b61d55768a2d110ea582b0fce0ff0eb01f3784dc",
+    "link": "https://explorer-studio.genlayer.com/transactions/0xd4f50c5863a45d2642761272b61d55768a2d110ea582b0fce0ff0eb01f3784dc",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x95657947b060cBb0A2F57a7fcB395881B5896468",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+      "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        "halihalibt/inkorder-genlayer/692fcf7e2da48466f0cf8a895bacc35f7f305fb2/quiet-button.txt",
+        "4b67bdde1f56fe86c4d3f969cc68b972d71b37bad77124525f8f4aeaffd0b229",
+        [
+          [
+            "button",
+            "#162435",
+            false
+          ],
+          [
+            ".cta:hover",
+            "#d34420",
+            false
+          ],
+          [
+            "#pay",
+            "#205ddd",
+            false
+          ]
+        ]
+      ],
+      "label": "three",
+      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
+      "proof": {
+        "active": "three",
+        "cascade": {
+          "unused": [
+            0,
+            1
+          ],
+          "winners": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "colors": [
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd"
+        ],
+        "defects": [],
+        "policy": "4b67bdde1f56fe86c4d3f969cc68b972d71b37bad77124525f8f4aeaffd0b229",
+        "relations": [
+          "SAME",
+          "SAME",
+          "SAME",
+          "SAME",
+          "SAME"
+        ],
+        "status": "RELEASED"
+      }
+    }
+  },
+  {
+    "label": "four",
+    "hash": "0x7c0ce32b05f750da2af5cf1965e78bb5d47a964021cba506fefb0f8fe80eae8f",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x7c0ce32b05f750da2af5cf1965e78bb5d47a964021cba506fefb0f8fe80eae8f",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x95657947b060cBb0A2F57a7fcB395881B5896468",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        "halihalibt/inkorder-genlayer/b1bda4b2889749e363aff9ffbe750b19ba6fcbf9/button-policy.txt",
+        "59d01ef6dc01d694c26a4adf07534a6ee194ec66f983b3085bb17ca9841d5b5c",
+        [
+          [
+            "button.cta",
+            "#ffeeaa",
+            false
+          ],
+          [
+            ".cta:hover.cta",
+            "#c31122",
+            false
+          ],
+          [
+            "#pay:focus.cta",
+            "#440000",
+            true
+          ],
+          [
+            "#pay:disabled",
+            "#eeeeee",
+            true
+          ]
+        ]
+      ],
+      "label": "four",
+      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
+      "proof": {
+        "active": "one",
+        "cascade": {
+          "unused": [],
+          "winners": [
+            0,
+            1,
+            2,
+            2,
+            3,
+            3,
+            2,
+            2
+          ]
+        },
+        "colors": [
+          "#ffeeaa",
+          "#c31122",
+          "#440000",
+          "#440000",
+          "#eeeeee",
+          "#eeeeee",
+          "#440000",
+          "#440000"
+        ],
+        "defects": [
+          [
+            4,
+            6,
+            "SAME"
+          ],
+          [
+            4,
+            7,
+            "SAME"
+          ]
+        ],
+        "policy": "59d01ef6dc01d694c26a4adf07534a6ee194ec66f983b3085bb17ca9841d5b5c",
+        "relations": [
+          "DIFFERENT",
+          "SAME",
+          "SAME",
+          "SAME",
+          "SAME"
+        ],
+        "status": "BLOCKED"
+      }
+    }
+  },
+  {
+    "label": "five",
+    "hash": "0x3d5308d49502e1020ec646f276ed904390b60bc9768b1345941315af851448a2",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x3d5308d49502e1020ec646f276ed904390b60bc9768b1345941315af851448a2",
+    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
+    "contract": "0x95657947b060cBb0A2F57a7fcB395881B5896468",
     "status": "FINALIZED",
     "result": "MAJORITY_AGREE",
     "execution": "SUCCESS",
     "leader_only": false,
     "votes": {
       "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
-      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
-      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
-    },
-    "deposit_wei": "25000000000008470",
-    "latest-final": {
-      "input": [
-        [
-          "button",
-          "#162435",
-          false
-        ],
-        [
-          ".cta:hover",
-          "#d34420",
-          false
-        ],
-        [
-          "#pay",
-          "#205ddd",
-          false
-        ]
-      ],
-      "label": "one",
-      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
-      "proof": {
-        "unused": [
-          0,
-          1
-        ],
-        "winners": [
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2,
-          2
-        ]
-      }
-    }
-  },
-  {
-    "label": "two",
-    "hash": "0xd8cb770312547e0c5d7f9b3fcc52ce3bdd9a20569fcc0dbd6f4cdd795760ca83",
-    "link": "https://explorer-studio.genlayer.com/transactions/0xd8cb770312547e0c5d7f9b3fcc52ce3bdd9a20569fcc0dbd6f4cdd795760ca83",
-    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0xA9F93a1C8913b4DAF59A5045626B6531Dcb75b11",
-    "status": "FINALIZED",
-    "result": "MAJORITY_AGREE",
-    "execution": "SUCCESS",
-    "leader_only": false,
-    "votes": {
-      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
       "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
-    },
-    "deposit_wei": "25000000000008470",
-    "latest-final": {
-      "input": [
-        [
-          "button",
-          "#162435",
-          false
-        ],
-        [
-          ".cta:hover",
-          "#d34420",
-          false
-        ],
-        [
-          ".cta:focus",
-          "#009776",
-          true
-        ]
-      ],
-      "label": "two",
-      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
-      "proof": {
-        "unused": [],
-        "winners": [
-          0,
-          1,
-          2,
-          2,
-          0,
-          1,
-          2,
-          2
-        ]
-      }
-    }
-  },
-  {
-    "label": "three",
-    "hash": "0x04aec425cef3700ca18f182fd4443f8d934923b50a6f312cd54be30446dd3513",
-    "link": "https://explorer-studio.genlayer.com/transactions/0x04aec425cef3700ca18f182fd4443f8d934923b50a6f312cd54be30446dd3513",
-    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0xA9F93a1C8913b4DAF59A5045626B6531Dcb75b11",
-    "status": "FINALIZED",
-    "result": "MAJORITY_AGREE",
-    "execution": "SUCCESS",
-    "leader_only": false,
-    "votes": {
-      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
-      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
-      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
-    },
-    "deposit_wei": "25000000000008470",
-    "latest-final": {
-      "input": [
-        [
-          "button",
-          "#162435",
-          false
-        ],
-        [
-          "#pay",
-          "#205ddd",
-          false
-        ],
-        [
-          "button:disabled",
-          "#b55200",
-          true
-        ],
-        [
-          ".cta:hover",
-          "#d34420",
-          false
-        ]
-      ],
-      "label": "three",
-      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
-      "proof": {
-        "unused": [
-          0,
-          3
-        ],
-        "winners": [
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2
-        ]
-      }
-    }
-  },
-  {
-    "label": "four",
-    "hash": "0x1a73a9b24b284e0d4a6c1b6d2e249b9149c91007d48a53ce3f903ae9d16e2abb",
-    "link": "https://explorer-studio.genlayer.com/transactions/0x1a73a9b24b284e0d4a6c1b6d2e249b9149c91007d48a53ce3f903ae9d16e2abb",
-    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0xA9F93a1C8913b4DAF59A5045626B6531Dcb75b11",
-    "status": "FINALIZED",
-    "result": "MAJORITY_AGREE",
-    "execution": "SUCCESS",
-    "leader_only": false,
-    "votes": {
-      "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
-      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
-      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
-      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle"
-    },
-    "deposit_wei": "25000000000008470",
-    "latest-final": {
-      "input": [
-        [
-          "button.cta",
-          "#ffeeaa",
-          false
-        ],
-        [
-          ".cta:hover.cta",
-          "#c31122",
-          false
-        ],
-        [
-          "#pay:focus.cta",
-          "#440000",
-          true
-        ]
-      ],
-      "label": "four",
-      "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
-      "proof": {
-        "unused": [],
-        "winners": [
-          0,
-          1,
-          2,
-          2,
-          0,
-          1,
-          2,
-          2
-        ]
-      }
-    }
-  },
-  {
-    "label": "rafa952ba8f72476a",
-    "hash": "0x98fe62c55a95c6aaafeae998a461ef9bae5e0133b4aea9adb129c26b50d1d432",
-    "link": "https://explorer-studio.genlayer.com/transactions/0x98fe62c55a95c6aaafeae998a461ef9bae5e0133b4aea9adb129c26b50d1d432",
-    "sender": "0x4f05720358643Dfa19B157FeA5743Bbef60A3bd4",
-    "contract": "0xA9F93a1C8913b4DAF59A5045626B6531Dcb75b11",
-    "status": "FINALIZED",
-    "result": "MAJORITY_AGREE",
-    "execution": "SUCCESS",
-    "leader_only": false,
-    "votes": {
-      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
-      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
-      "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
       "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
-      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
     },
     "deposit_wei": "25000000000008470",
     "latest-final": {
       "input": [
+        "halihalibt/inkorder-genlayer/b1bda4b2889749e363aff9ffbe750b19ba6fcbf9/button-policy.txt",
+        "59d01ef6dc01d694c26a4adf07534a6ee194ec66f983b3085bb17ca9841d5b5c",
         [
-          "button",
-          "#323c44",
-          false
-        ],
-        [
-          ".cta:hover",
-          "#ee5c33",
-          false
-        ],
-        [
-          ".cta:focus.cta",
-          "#3638bc",
-          true
-        ],
-        [
-          "#pay:disabled",
-          "#168156",
-          true
+          [
+            "button",
+            "#162435",
+            false
+          ],
+          [
+            ".cta:hover",
+            "#d34420",
+            false
+          ],
+          [
+            "#pay",
+            "#205ddd",
+            false
+          ]
         ]
       ],
-      "label": "rafa952ba8f72476a",
+      "label": "five",
       "owner": "0x4f05720358643dfa19b157fea5743bbef60a3bd4",
       "proof": {
-        "unused": [],
-        "winners": [
-          0,
-          1,
-          2,
-          2,
-          3,
-          3,
-          3,
-          3
+        "active": "one",
+        "cascade": {
+          "unused": [
+            0,
+            1
+          ],
+          "winners": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "colors": [
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd",
+          "#205ddd"
+        ],
+        "defects": [
+          [
+            0,
+            1,
+            "DIFFERENT"
+          ]
+        ],
+        "policy": "59d01ef6dc01d694c26a4adf07534a6ee194ec66f983b3085bb17ca9841d5b5c",
+        "relations": [
+          "DIFFERENT",
+          "SAME",
+          "SAME",
+          "SAME",
+          "SAME"
+        ],
+        "status": "BLOCKED"
+      }
+    }
+  },
+  {
+    "label": "r9a0a876ddc544239",
+    "hash": "0x3431a73630214872448618a1a3637b528bc5344a64b49a70a858a490c3f49547",
+    "link": "https://explorer-studio.genlayer.com/transactions/0x3431a73630214872448618a1a3637b528bc5344a64b49a70a858a490c3f49547",
+    "sender": "0x8A565a3D9dcE5bB0B944F334ac009a1c307eCCD6",
+    "contract": "0x95657947b060cBb0A2F57a7fcB395881B5896468",
+    "status": "FINALIZED",
+    "result": "MAJORITY_AGREE",
+    "execution": "SUCCESS",
+    "leader_only": false,
+    "votes": {
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+    },
+    "deposit_wei": "25000000000008470",
+    "latest-final": {
+      "input": [
+        "halihalibt/inkorder-genlayer/b1bda4b2889749e363aff9ffbe750b19ba6fcbf9/button-policy.txt",
+        "59d01ef6dc01d694c26a4adf07534a6ee194ec66f983b3085bb17ca9841d5b5c",
+        [
+          [
+            "button",
+            "#323c44",
+            false
+          ],
+          [
+            ".cta:hover",
+            "#ee5c33",
+            false
+          ],
+          [
+            ".cta:focus.cta",
+            "#3638bc",
+            true
+          ],
+          [
+            "#pay:disabled",
+            "#168156",
+            true
+          ]
         ]
+      ],
+      "label": "r9a0a876ddc544239",
+      "owner": "0x8a565a3d9dce5bb0b944f334ac009a1c307eccd6",
+      "proof": {
+        "active": "r9a0a876ddc544239",
+        "cascade": {
+          "unused": [],
+          "winners": [
+            0,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "colors": [
+          "#323c44",
+          "#ee5c33",
+          "#3638bc",
+          "#3638bc",
+          "#168156",
+          "#168156",
+          "#168156",
+          "#168156"
+        ],
+        "defects": [],
+        "policy": "59d01ef6dc01d694c26a4adf07534a6ee194ec66f983b3085bb17ca9841d5b5c",
+        "relations": [
+          "DIFFERENT",
+          "SAME",
+          "SAME",
+          "SAME",
+          "SAME"
+        ],
+        "status": "RELEASED"
       }
     }
   }

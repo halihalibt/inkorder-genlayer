@@ -192,3 +192,54 @@ p {
     font-size: 11px;
   }
 }
+
+#verdict {
+  border-left: 4px solid currentColor;
+  padding: 16px;
+  margin: 16px 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+button:focus-visible {
+  outline: 3px solid #f79c51;
+}
+.policy {
+  border: 1px solid #b8b2a8;
+  padding: 15px 22px;
+  cursor: pointer;
+}
+.policy summary {
+  font-weight: 700;
+}
+.policy p {
+  display: inline-block;
+  margin: 8px 15px 0 0;
+  font-size: 14px;
+}
+.policy a {
+  font: 12px monospace;
+}
+
+.policy select {
+  max-width: 100%;
+  display: inline-block;
+  margin: 12px 12px 8px 0;
+}
+.policy p {
+  display: block;
+  max-width: none;
+  white-space: pre-wrap;
+}
+#digest {
+  font: 11px monospace;
+  overflow-wrap: anywhere;
+  margin-top: 10px;
+}
+#custom input {
+  width: 100%;
+  display: block;
+  margin: 8px 0;
+}
+#source[hidden] {
+  display: none;
+}

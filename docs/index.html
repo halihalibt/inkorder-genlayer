@@ -15,6 +15,29 @@
         Audit the color of <code>button#pay.cta</code> across eight state
         combinations.
       </p>
+      <details class="policy" open>
+        <summary>Policy source</summary>
+        <select aria-label="Policy" id="policy">
+          <option value="one">01 · Responsive hover</option>
+          <option value="two">02 · Quiet checkout</option>
+          <option value="custom">Use a public GitHub policy</option>
+        </select>
+        <a id="source" target="_blank" rel="noopener">Open source ↗</a>
+        <div id="custom" hidden>
+          <label
+            >Immutable GitHub path<input
+              id="path"
+              placeholder="owner/repository/40-character-commit/policy.txt" /></label
+          ><button id="fetch">Load and hash</button>
+        </div>
+        <p id="terms"></p>
+        <div id="digest"></div>
+        <p>
+          Only a passing audit updates this policy’s active revision. Compare
+          the same rules under both policies. Add a disabled override to test
+          the difference.
+        </p>
+      </details>
       <section>
         <div>
           <h2>01 &nbsp; Rule stack</h2>
@@ -33,8 +56,9 @@
       </section>
       <div class="bar">
         <button id="wallet" data-title="Link signing wallet"></button
-        ><button id="send">Publish audit ↗</button>
+        ><button id="send">Audit revision ↗</button>
       </div>
+      <aside id="verdict" aria-live="polite" hidden></aside>
       <footer>
         <div>
           Studionet · 61999 &nbsp; / &nbsp; Public input · Protocol deposit up
@@ -46,7 +70,8 @@
           <option>one</option>
           <option>two</option>
           <option>three</option>
-          <option>four</option></select
+          <option>four</option>
+          <option>five</option></select
         ><button id="sample">Read chain example</button>
         <details id="result">
           <summary>Finalized record</summary>
