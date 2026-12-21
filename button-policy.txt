@@ -1,0 +1,4 @@
+Payment button color contract, edition 1
+A resting button should change ink when the pointer moves over it.
+Keyboard focus must keep the same ink whether or not the pointer hovers.
+Whenever payment is unavailable, hover and focus must leave its disabled ink untouched.
